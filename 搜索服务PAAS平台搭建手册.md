@@ -23,6 +23,25 @@
 >>bin/elasticsearch        #启动ES服务
 ```
 ###### 打开浏览器，输入：http://server1:9200 查看是否可打开如下ES配置界面：
+```
+{
+  "name" : "u7HWZVL",
+  "cluster_name" : "elasticsearch",
+  "cluster_uuid" : "SqUyD0SST5eVTLE2NamNUw",
+  "version" : {
+    "number" : "6.3.2",
+    "build_flavor" : "default",
+    "build_type" : "tar",
+    "build_hash" : "053779d",
+    "build_date" : "2018-07-20T05:20:23.451332Z",
+    "build_snapshot" : false,
+    "lucene_version" : "7.3.1",
+    "minimum_wire_compatibility_version" : "5.6.0",
+    "minimum_index_compatibility_version" : "5.0.0"
+  },
+  "tagline" : "You Know, for Search"
+}
+```
 ##### 3.2, 安装Ansj分词器：
 ```
 >>sudo ./bin/elasticsearch-plugin install https://github.com/NLPchina/elasticsearch-analysis-ansj/releases/download/v6.3.2/elasticsearch-analysis-ansj-6.3.2.0-release.zip #在线安装分词器
